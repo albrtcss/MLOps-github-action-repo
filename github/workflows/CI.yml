@@ -1,0 +1,11 @@
+name: ML Model CI Pipeline
+
+on: 
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+    jobs:
+      test-model:
+        runs-on: ubuntu-latest
